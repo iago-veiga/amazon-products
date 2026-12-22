@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/udondan/amazon-products/compare/v0.2.1...v0.2.2) (2026-12-22)
+
+
+### Dependencies
+
+* **deps:** update dependency mcp to v2.4.0 ([#54](https://github.com/udondan/amazon-products/issues/54)) ([39cff1a](https://github.com/udondan/amazon-products/commit/39cff1af93d4147cea6e93c7a21276fbd93911c2))
+
 ## [0.2.1](https://github.com/udondan/amazon-products/compare/v0.2.0...v0.2.1) (2026-12-21)
 
 
